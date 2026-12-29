@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100e29">
+<title>任务星图 · Terminal-Bench 4.0 · Salotto</title>
+<meta name="description" content="Salotto 的 Terminal-Bench 4.0 中文调研。点亮 7 个星座中的 66 颗星，探索每一项任务。">
+<link rel="icon" href="assets/cat.png">
+<link rel="stylesheet" href="style.css">
+<script src="tasks.js" defer></script>
+<script src="sky.js" defer></script>
+</head>
+<body>
+<div class="vista" aria-hidden="true"><div id="dust"></div><div class="city"></div></div>
+<header>
+  <a class="home" href="https://github.com/liyd"><img src="assets/cat.png" alt="" width="44" height="44">Salotto</a>
+  <nav>
+    <button id="audio" type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 17V5l12-3v14M9 9l12-3M9 17c0 4-7 5-7 1s7-4 7-1ZM21 16c0 4-7 5-7 1s7-4 7-1Z"/></svg><span>星音关</span></button>
+    <a href="https://github.com/liyd/terminal-bench-v4-survey">调研仓库 ↗</a>
+  </nav>
+</header>
+<main>
+  <div class="heading">
+    <div><div class="kicker">TERMINAL-BENCH &nbsp; / &nbsp; 4.0</div>
+    <h1>任务星图<img src="assets/moon.png" width="41" height="41" alt=""></h1>
+    <p>点亮 7 个星座里的 66 颗星，探索智能体评测。</p></div>
+    <div class="finder">
+      <label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" autocomplete="off" aria-label="搜索任务或分类" placeholder="搜索任务或分类" aria-controls="results"><kbd>/</kbd></label>
+      <div id="results" hidden></div>
+    </div>
+  </div>
+  <div class="layout">
+    <section id="sky" aria-label="七个星座"></section>
+    <aside>
+      <div class="info" aria-live="polite">
+        <div id="index"></div>
+        <h2 id="name"></h2>
+        <div class="tags"><span id="group"></span> <span id="field"></span></div>
+        <div id="intro"></div>
+        <div class="hours">专家预计用时 <strong id="hours"></strong></div>
+        <a id="source" target="_blank" rel="noopener">阅读中文调研 <span>↗</span></a>
+      </div>
+      <div class="control">
+        <button id="prev" aria-label="上一颗">←</button>
+        <button id="random">✧ &nbsp; 随机探索</button>
+        <button id="next" aria-label="下一颗">→</button>
+      </div>
+      <div class="progress"><span>已点亮</span><output></output></div>
+      <div class="track"><div></div></div>
+    </aside>
+  </div>
+  <noscript>交互星图需要 JavaScript。你也可以通过右上角的链接直接阅读调研。</noscript>
+</main>
+</body>
+</html>
