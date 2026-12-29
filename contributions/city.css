@@ -1,0 +1,62 @@
+:root{color-scheme:dark;--fg:#fff1d4;--muted:#bcb9db;--line:#a699da40;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 70% 51%,#36215d 0%,transparent 60%),linear-gradient(#0e0c22,#1b1641 56%,#100e27);margin:0;color:var(--fg);font:15px/1.5 system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column;overflow-x:hidden}
+header,footer,.summary,.stat,header a,.daynav,.bar,.switch,.tools,.legend,.selected,.tools button{display:flex;align-items:center}
+header,footer,.summary,.bar,.selected{justify-content:space-between}
+header,footer,main{margin:0 auto;width:min(92%,1600px)}
+header{height:80px;border-bottom:1px solid var(--line)}
+header a{gap:9px;text-decoration:none;color:var(--fg);font:700 22px var(--mono);letter-spacing:-1px}
+header a img{image-rendering:pixelated}
+.brand{color:#e5d9f7;letter-spacing:3px;font-size:15px}
+.brand i{font-style:normal;color:#ffbc9f}
+main{flex:1;display:flex;flex-direction:column}
+.summary{padding:clamp(24px,4vh,60px) 1% 0;gap:22px}
+.eyebrow{color:#ffc09b;font:14px var(--mono);letter-spacing:1.6px}
+.stat{gap:18px}
+strong{font:700 clamp(60px,6vw,96px)/1.2 var(--mono);letter-spacing:-.06em}
+h1{font-size:21px;letter-spacing:3px;margin:20px 0 0;font-weight:500}
+.sub{color:var(--muted)}
+.sub span{margin:0 8px}
+.sub b{font:500 17px var(--mono);color:var(--fg)}
+#goPeak,#goPeak b{color:#ffc492}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid #ffd5ab;outline-offset:3px}
+button:disabled{opacity:.32;cursor:default}
+.daynav{gap:12px}
+.daynav button{width:34px;height:36px;background:#d4c1ff0c;border-radius:9px;font:24px var(--mono)}
+time{font:19px var(--mono)}
+.selected{padding:10px 4px 0;color:var(--muted)}
+#counter{font-weight:600;color:#ffe3b0}
+.space{position:relative;flex:1;min-height:clamp(360px,50vh,880px)}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.hint{position:absolute;bottom:12px;width:100%;text-align:center;color:#b2accf;pointer-events:none;font-size:13px;letter-spacing:1px}
+.bar{margin:12px 1% 24px}
+.switch,.tools{gap:5px}
+.switch{border:1px solid var(--line);padding:4px;background:#0e0b2399;border-radius:13px}
+.switch button,.tools button{border-radius:9px;color:#d6cfe8;min-height:40px}
+.switch button{padding:0 20px;font-size:14px}
+.switch button[aria-pressed=true]{background:#ffcfaf;color:#221932;font-weight:650}
+.tools button{min-width:42px;justify-content:center;border:1px solid var(--line);font-size:20px}
+.tools button[aria-pressed=true],button:hover:not(:disabled){background-color:#bcb1f033;color:#fff0c4}
+#spin{font-size:14px;gap:6px;padding:0 12px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+footer{border-top:1px solid var(--line);height:68px;color:var(--muted);font-size:13px}
+.legend{gap:5px}.legend i{display:block;width:13px;height:13px;border-radius:3px}
+@media(max-width:660px){
+header{height:62px}header a{font-size:18px;gap:5px}header a img{height:36px;width:36px}.brand{font-size:13px}
+.summary{padding:21px 0 0;align-items:flex-start;flex-direction:column;gap:15px}
+.eyebrow{font-size:12px;letter-spacing:1px}
+.stat{gap:12px}strong{font-size:54px}h1{font-size:17px;margin-top:14px}
+.sub,.sub b{font-size:14px}.date-panel{display:flex;align-items:center;width:100%;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+.daynav{gap:6px}.daynav button{width:30px;height:36px}time{font-size:14px}
+.selected{padding:0;font-size:13px;gap:7px}
+.space{min-height:285px}
+.switch button{font-size:13px;padding:0 9px;min-height:36px}
+.tools button{min-width:36px;min-height:38px}
+#spin{padding:0}#spin span{display:none}
+.hint{font-size:12px;letter-spacing:0}
+.bar{margin:8px 0 18px}
+footer{font-size:11px;height:54px}.legend{gap:3px}.legend i{width:10px;height:10px}
+}
+@media(max-width:360px){#weekday{display:none}.switch button{padding:0 6px}.legend i{width:8px;height:8px}}

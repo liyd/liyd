@@ -5,3 +5,5 @@
 我关注计算机视觉、AI 智能体和模型评测。
 
 [`@liyd`](https://github.com/liyd)　·　2013 年加入 GitHub　·　[原创仓库 ↗](https://github.com/liyd?tab=repositories&type=source&sort=updated)
+
+<a href="https://liyd.github.io/liyd/contributions/"><img src="./contributions/city.svg" width="100%" alt="我的 GitHub 贡献之城，点击旋转、缩放，查看每天的贡献"></a>

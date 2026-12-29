@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100e24">
+<title>贡献之城 · Salotto</title>
+<link rel="icon" href="../assets/cat.png">
+<link rel="stylesheet" href="city.css">
+<script type="module" src="city.mjs"></script>
+</head>
+<body>
+<header><a href="https://github.com/liyd" aria-label="返回 Salotto 的 GitHub 主页"><img src="../assets/cat.png" width="43" height="43" alt="">Salotto</a><div class="brand">贡献之城 <i>✦</i></div></header>
+<main>
+ <section class="summary" aria-label="贡献统计">
+  <div><div class="eyebrow" id="range">GITHUB CONTRIBUTIONS</div>
+  <div class="stat"><strong id="total">—</strong><h1>次贡献</h1></div>
+  <div class="sub">活跃 <b id="active">—</b> 天 <span>·</span> 单日最高 <button id="goPeak" title="定位到贡献最多的一天"><b id="peak">—</b> 次 ↗</button></div></div>
+  <div class="date-panel">
+   <div class="daynav"><button id="prev" aria-label="前一天">‹</button><time id="date">—</time><button id="next" aria-label="后一天">›</button></div>
+   <div class="selected"><span id="weekday"></span> <span id="counter" aria-live="polite"></span></div>
+  </div>
+ </section>
+ <section class="space">
+  <canvas id="city" tabindex="0" aria-label="三维贡献日历。拖动旋转，滚轮或双指缩放，点选建筑查看日期和贡献。左右方向键切换日期。"></canvas>
+  <div class="hint" id="hint">拖动旋转　·　滚轮缩放　·　点选日期</div>
+ </section>
+ <div class="bar">
+  <div class="switch"><button id="year">全年</button><button id="recent">近 13 周</button></div>
+  <div class="tools">
+   <button id="spin" aria-pressed="false" title="自动环绕" aria-label="自动环绕"><svg viewBox="0 0 24 24"><path d="m10 12 7 4-7 4m7-4c-2 .6-3 .6-5 .6C6 16.6 2 14.7 2 12s4-5 10-5 10 2.3 10 5"/></svg><span>环绕</span></button>
+   <button id="less" title="缩小" aria-label="缩小">−</button><button id="more" title="放大" aria-label="放大">+</button>
+   <button id="reset" title="重置视角" aria-label="重置视角"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8.2 8.2 0 1 1 2 7"/></svg></button>
+  </div>
+ </div>
+</main>
+<footer><span>GitHub 日历快照 · 含匿名私有贡献</span><div class="legend">少 <i></i><i></i><i></i><i></i><i></i><i></i> 多</div></footer>
+</body>
+</html>
